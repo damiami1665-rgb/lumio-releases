@@ -1,10 +1,7 @@
-# Lumio — Descargas
+# Lumio
 
-Aquí se publican los **APK** de cada versión de Lumio para Android TV.
-El código fuente es privado; este repositorio solo aloja las descargas.
+App para Android TV, Fire TV y móvil.
 
-## Instalar / actualizar
+**[Descargar la última versión](../../releases/latest)** (`Lumio.apk`). La app avisa cuando hay una nueva.
 
-1. Entra en **[Releases](../../releases/latest)** y descarga `Lumio.apk`.
-2. Pásalo a tu Android TV (p. ej. con *Downloader* o `adb install`).
-3. La propia app avisa cuando hay una versión nueva y la instala sola.
+Versión modificada de [Bambi](https://github.com/grodri99/bambi), de Gonzalo Rodríguez. Licencia [GPL-3.0](LICENSE). El código fuente va en cada versión.
